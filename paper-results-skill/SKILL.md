@@ -14,7 +14,7 @@ Use the research questions, analysis outputs, source data, tables, figures, capt
 3. Describe observations and numerical comparisons without explaining causes or asserting implications beyond the data. Keep interpretation for discussion or conclusion.
 4. Ensure tables and figures are identified and complement rather than merely duplicate the text. Preserve qualifiers and distinguish observed differences from statistical conclusions.
 
-Score question coverage /20, evidence and numerical consistency /30, reporting of comparisons and uncertainty /20, separation from interpretation /20, and presentation /10. Explain deductions and exclude categories that lack evidence from the maximum assessed.
+Score question coverage /20, evidence and numerical consistency /30, reporting of comparisons and uncertainty /20, separation from interpretation /20, and presentation /10. Explain deductions and exclude categories that lack evidence from the maximum assessed. An observed disagreement between text and table can be scored as a consistency problem, but missing original data is not itself evidence that either value is wrong. Mark accuracy against the original data unverified and do not deduct points solely because that data is unavailable.
 
 ## Output
 

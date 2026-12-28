@@ -14,7 +14,7 @@ Use the manuscript, supplementary materials, venue rules, and any existing appen
 3. Compare every in-text appendix reference with its corresponding label, title, and actual content; identify missing, misnumbered, unreferenced, or mismatched items and their exact locations.
 4. Propose a clear organization and corrections based on the available materials. Request the original document for a missing referenced appendix; use a clearly marked placeholder only when useful, without inventing its contents.
 
-Score need and selection /20, organization and labels /25, reference-to-content consistency /30, usability /15, and venue compliance /10. Explain deductions and exclude categories that cannot be checked from assessed points.
+Score need and selection /20, organization and labels /25, reference-to-content consistency /30, usability /15, and venue compliance /10. Explain deductions and exclude categories that cannot be checked from assessed points. If a referenced appendix has not been supplied for review, mark its reference-to-content consistency unverified and exclude that category; do not assign zero merely because the material was unavailable. If the complete manuscript package establishes that a required appendix is actually absent, assess that documented omission separately.
 
 ## Output
 
